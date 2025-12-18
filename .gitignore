@@ -1,0 +1,31 @@
+# --- Unity 垃圾过滤 ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+/[Uu]ser[Ss]ettings/
+
+# --- Visual Studio / C++ 垃圾过滤 ---
+.vs/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.ipch
+/x64/
+/x86/
+/Debug/
+/Release/
+*.pdb
+*.iobj
+*.ipdb
+
+# --- 系统垃圾 ---
+.DS_Store
+Thumbs.db
+
+# --- 保护我们的核心二进制输出 (可选，但我建议先忽略，由我们手动管理发布) ---
+# Isomorph_Core/builds/
